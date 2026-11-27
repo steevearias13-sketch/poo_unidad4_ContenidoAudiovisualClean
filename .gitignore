@@ -1,0 +1,11 @@
+# Carpetas de compilación de NetBeans / Ant
+/build/
+/dist/
+/nbproject/private/
+
+# Archivos de datos generados en ejecución local
+/datos/
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
