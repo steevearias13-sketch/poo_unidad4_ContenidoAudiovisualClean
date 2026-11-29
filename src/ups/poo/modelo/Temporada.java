@@ -9,38 +9,39 @@ package ups.poo.modelo;
  * @author Steeve
  */
 public class Temporada {
+
     private int numeroTemporada;
     private int cantidadEpisodios;
-    
-    public Temporada(int numeroTemporada, int cantidadEpisodios){
+
+    public Temporada(int numeroTemporada, int cantidadEpisodios) {
         setNumeroTemporada(numeroTemporada);
         setCantidadEpisodios(cantidadEpisodios);
     }
-    
-    public int getNumeroTemporada(){
+
+    public int getNumeroTemporada() {
         return numeroTemporada;
     }
-    
-    public final void setNumeroTemporada(int numeroTemporada){
-        if(numeroTemporada <= 0){
+
+    public final void setNumeroTemporada(int numeroTemporada) {
+        if (numeroTemporada <= 0) {
             throw new IllegalArgumentException("El numero de temporada debe ser mayor a cero.");
         }
         this.numeroTemporada = numeroTemporada;
     }
-    
-    public int getCantidadEpisodios(){
+
+    public int getCantidadEpisodios() {
         return cantidadEpisodios;
     }
-    
-    public final void setCantidadEpisodios(int cantidadEpisodios){
-        if(cantidadEpisodios <= 0){
+
+    public final void setCantidadEpisodios(int cantidadEpisodios) {
+        if (cantidadEpisodios <= 0) {
             throw new IllegalArgumentException("La cantidad de episodios debe ser mayor a cero.");
         }
         this.cantidadEpisodios = cantidadEpisodios;
     }
-    
+
     @Override
-    public String toString(){
+    public String toString() {
         return String.format("Temporada %d (%d episodios)", numeroTemporada, cantidadEpisodios);
     }
 }
